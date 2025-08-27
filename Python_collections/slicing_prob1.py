@@ -1,0 +1,9 @@
+lst=[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17]
+print(lst[3:9])
+print(lst[10:4:-2])
+print(lst[::-1])
+print(lst[:])
+print(lst[9:15:2])
+print(lst[:6:])
+print(lst[6:])
+print(lst[1::5])

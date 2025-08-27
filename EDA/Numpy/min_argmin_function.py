@@ -1,0 +1,12 @@
+import numpy as np
+a=np.array([[4,5,9,78],[55,7,3,2],[9,66,3,1]])
+print(a)
+print("*********************")
+print(np.min(a))
+print(np.argmin(a))
+print("*********************")
+print(np.min(a,axis=1))
+print(np.min(a,axis=0))
+print("*********************")
+print(np.argmin(a,axis=0))
+print(np.argmin(a,axis=1))

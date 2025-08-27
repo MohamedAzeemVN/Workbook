@@ -1,0 +1,6 @@
+import numpy as np
+a=np.array([[1,2,3],[4,5,6],[9,8,7]])
+print(a)
+print("***********************************")
+print(a.flatten())                          #array will be coverted to 1-Dimention
+
